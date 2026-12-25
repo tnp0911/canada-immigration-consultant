@@ -39,7 +39,7 @@ class TestConversationAgent(unittest.IsolatedAsyncioTestCase):
         # Set up the necessary attributes and mocks
         self.agent.translator = AsyncMock()
         self.agent.chat = MagicMock()
-        self.agent.model_name = "katanemo/Arch-Router-1.5B"
+        self.agent.model_name = "meta-llama/Llama-3.1-8B-Instruct"
         self.agent.history = []
         
         # Implement handle_user_request with proper input validation

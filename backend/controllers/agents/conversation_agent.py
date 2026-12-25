@@ -28,7 +28,7 @@ class ConversationAgent:
         self.HUGGINGFACEHUB_API_TOKEN = os.getenv("HUGGINGFACEHUB_API_TOKEN")
         self.max_tokens = max_tokens
         self.temperature = temperature
-        self.model_name = "katanemo/Arch-Router-1.5B"
+        self.model_name = "meta-llama/Llama-3.1-8B-Instruct"
         
         
         self.initialize_model()
@@ -67,7 +67,7 @@ class ConversationAgent:
         
     def initialize_model(self):
         print(self.model_name)
-        if self.model_name == "katanemo/Arch-Router-1.5B":
+        if self.model_name == "meta-llama/Llama-3.1-8B-Instruct":
             # Primary model initialization
             self.llm = HuggingFaceEndpoint(
                 repo_id=self.model_name,

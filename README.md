@@ -45,11 +45,15 @@ Live Demo: https://iris-canada.streamlit.app/
 <img width="1919" height="1016" alt="Screenshot 2026-05-01 170403" src="https://github.com/user-attachments/assets/0dac7d7a-46e2-4369-9bec-5d213a04bb2e" />
 
 
-<a id="deployment-limitations"></a>
-#### ⚠️⚠️⚠️ Deployment Limitations
-- ‼️ Designed for demonstration purposes; usage may be rate-limited, and model availability and response consistency may vary depending on external inference providers
-- ☁️ Hosted on a free-tier cloud service with limited CPU and RAM ➡️ If the system falls back to the local model, responses may be unavailable
-- ⏳ May experience cold starts after periods of inactivity 
+#### ⚠️ Live Demo Limitations
+
+The application is currently deployed, and most features remain accessible. However, the main AI chat functionality is temporarily unavailable.
+
+The project originally relied on Hugging Face's free serverless Inference API for text generation. Due to changes in inference pricing and free-tier availability, maintaining hosted LLM inference now requires paid credits.
+
+As this is a personal project, I currently don't have a budget for paid inference services.
+
+The source code remains available for anyone interested in exploring or running the project locally with a compatible inference provider or locally hosted LLM.
 
 ### Installation
 <b><i>1. Clone the repository: </i></b>
