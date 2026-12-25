@@ -67,6 +67,19 @@ if "messages" not in st.session_state:
 
 
 def get_consultation_page():
+    st.info(
+        """
+        Due to changes in inference pricing and free-tier availability from Hugging Face, 
+        this feature may not work as expected.
+
+        Please visit [Klymentiev's blog](https://klymentiev.com/blog/huggingface-inference-api) 
+        for more information.
+
+        As this is a personal, non-profit project, I currently don't have a budget 
+        for paid inference services.
+        """,
+    icon="ℹ️"
+)
     if 'iris_id' not in st.session_state:
         st.session_state.iris_id = None
 
